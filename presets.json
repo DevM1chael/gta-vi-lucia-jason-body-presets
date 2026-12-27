@@ -1,0 +1,36 @@
+{
+  "game": "Grand Theft Auto VI",
+  "aliases": [
+    "GTA VI",
+    "GTA 6",
+    "GTA Ⅵ"
+  ],
+  "mod": "Heavy Weight",
+  "tested_version": "1.0.0",
+  "framework": "Kerosene",
+  "install_directory": "plugins/Kerosene/addons/heavy-weight/presets/",
+  "presets": [
+    {
+      "character": "Lucia",
+      "version": "V2",
+      "file": "presets/lucia_14.ini",
+      "reference": {
+        "base_fat": 1,
+        "extra_fat": 12,
+        "fat_stage": 14,
+        "muscle_level": 4
+      }
+    },
+    {
+      "character": "Jason",
+      "file": "presets/jason_muscle.ini",
+      "reference": {
+        "base_fat": 0,
+        "base_muscle_level": 4,
+        "extra_muscle": 6,
+        "muscle_level": 10
+      }
+    }
+  ],
+  "includes_weight_lock": false
+}
