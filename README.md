@@ -1,7 +1,21 @@
 # GTA VI · Lucia & Jason Body Presets
 
 **Grand Theft Auto VI (GTA 6)** · Heavy Weight 1.0.0 · Kerosene · VODKA  
-Two independent INI presets for Lucia and Jason. [English guide](#english) · [Guia em português](#português) · [Download ZIP](https://github.com/DevM1chael/gta-vi-lucia-jason-body-presets/archive/refs/heads/main.zip)
+Two independent INI presets for Lucia and Jason. [English guide](#english) · [Guia em português](#português)
+
+## Lucia V2 · Galeria / Gallery
+
+Clique nas imagens para ampliar. / Click any screenshot for the full resolution.
+
+| Casual · Frente / Front | Casual · Perfil / Side | Três quartos / Three-quarter |
+|:---:|:---:|:---:|
+| [![Lucia V2 — top preto e calça cargo, de frente](images/lucia-v2/casual-front.png)](images/lucia-v2/casual-front.png) | [![Lucia V2 — top preto e calça cargo, de perfil](images/lucia-v2/casual-side.png)](images/lucia-v2/casual-side.png) | [![Lucia V2 — biquíni branco, em três quartos](images/lucia-v2/three-quarter.png)](images/lucia-v2/three-quarter.png) |
+
+| Frente / Front | Perfil / Side | Costas / Back |
+|:---:|:---:|:---:|
+| [![Lucia V2 — biquíni branco, de frente](images/lucia-v2/front.png)](images/lucia-v2/front.png) | [![Lucia V2 — biquíni branco, de perfil](images/lucia-v2/side.png)](images/lucia-v2/side.png) | [![Lucia V2 — biquíni branco, de costas](images/lucia-v2/back.png)](images/lucia-v2/back.png) |
+
+[Download ZIP](https://github.com/DevM1chael/gta-vi-lucia-jason-body-presets/archive/refs/heads/main.zip)
 
 | Character / Personagem | File / Arquivo | Preview / Prévia |
 | --- | --- | --- |
