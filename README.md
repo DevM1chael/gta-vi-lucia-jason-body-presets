@@ -3,11 +3,20 @@
 **Grand Theft Auto VI (GTA 6)** · Heavy Weight 1.0.0 · Kerosene · VODKA  
 Two independent INI presets for Lucia and Jason. [English guide](#english) · [Guia em português](#português)
 
-## Lucia V2 · Galeria / Gallery
+## Lucia V4 · Galeria / Gallery
 
-As fotos abaixo mostram a **V2**. O preset atual é a **V4**, com busto e glúteos menores e braços, ombros e panturrilhas mais suaves. / The screenshots below show **V2**. The current preset is **V4**, with a smaller bust and butt and softer arms, shoulders and calves.
+Clique nas imagens para ampliar. O preset muda só o corpo. Cabelo, tatuagens e roupas não estão incluídos. / Click any screenshot to enlarge. The preset changes the body only. Hair, tattoos and clothes are not included.
 
-Clique nas imagens para ampliar. / Click any screenshot for the full resolution.
+| Biquíni · Frente / Front | Biquíni · Três quartos / Three-quarter | Biquíni · Perfil / Side | Biquíni · Costas / Back |
+|:---:|:---:|:---:|:---:|
+| [![Lucia V4, biquíni listrado, de frente](images/lucia-v4/bikini-front.webp)](images/lucia-v4/bikini-front.webp) | [![Lucia V4, biquíni listrado, em três quartos](images/lucia-v4/bikini-three-quarter.webp)](images/lucia-v4/bikini-three-quarter.webp) | [![Lucia V4, biquíni listrado, de perfil](images/lucia-v4/bikini-side.png)](images/lucia-v4/bikini-side.png) | [![Lucia V4, biquíni listrado, de costas](images/lucia-v4/bikini-back.webp)](images/lucia-v4/bikini-back.webp) |
+
+| Maiô / Swimsuit · Frente / Front | Maiô / Swimsuit · Três quartos / Three-quarter | Maiô / Swimsuit · Perfil / Side |
+|:---:|:---:|:---:|
+| [![Lucia V4, maiô, de frente](images/lucia-v4/swimsuit-front.webp)](images/lucia-v4/swimsuit-front.webp) | [![Lucia V4, maiô, em três quartos](images/lucia-v4/swimsuit-three-quarter.webp)](images/lucia-v4/swimsuit-three-quarter.webp) | [![Lucia V4, maiô, de perfil](images/lucia-v4/swimsuit-side.webp)](images/lucia-v4/swimsuit-side.webp) |
+
+<details>
+<summary>Lucia V2 · Galeria anterior / Previous gallery</summary>
 
 | Casual · Frente / Front | Casual · Perfil / Side | Três quartos / Three-quarter |
 |:---:|:---:|:---:|
@@ -16,6 +25,8 @@ Clique nas imagens para ampliar. / Click any screenshot for the full resolution.
 | Frente / Front | Perfil / Side | Costas / Back |
 |:---:|:---:|:---:|
 | [![Lucia V2 — biquíni branco, de frente](images/lucia-v2/front.png)](images/lucia-v2/front.png) | [![Lucia V2 — biquíni branco, de perfil](images/lucia-v2/side.png)](images/lucia-v2/side.png) | [![Lucia V2 — biquíni branco, de costas](images/lucia-v2/back.png)](images/lucia-v2/back.png) |
+
+</details>
 
 [Download ZIP](https://github.com/DevM1chael/gta-vi-lucia-jason-body-presets/archive/refs/heads/main.zip)
 
