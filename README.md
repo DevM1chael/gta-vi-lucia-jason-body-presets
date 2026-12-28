@@ -5,6 +5,8 @@ Two independent INI presets for Lucia and Jason. [English guide](#english) · [G
 
 ## Lucia V2 · Galeria / Gallery
 
+As fotos abaixo mostram a **V2**. O preset atual é a **V4**, com busto e glúteos menores e braços, ombros e panturrilhas mais suaves. / The screenshots below show **V2**. The current preset is **V4**, with a smaller bust and butt and softer arms, shoulders and calves.
+
 Clique nas imagens para ampliar. / Click any screenshot for the full resolution.
 
 | Casual · Frente / Front | Casual · Perfil / Side | Três quartos / Three-quarter |
@@ -19,7 +21,8 @@ Clique nas imagens para ampliar. / Click any screenshot for the full resolution.
 
 | Character / Personagem | File / Arquivo | Preview / Prévia |
 | --- | --- | --- |
-| Lucia V2 · Curvas definidas / Curvy | [lucia_14.ini](presets/lucia_14.ini) | Preview Fat → Fat Stage → Max (14) |
+| **Lucia V4** · Curvas naturais / Natural curves · **Atual / Current** | [lucia_14.ini](presets/lucia_14.ini) | Preview Fat → Fat Stage → Max (14) |
+| Lucia V2 · Curvas definidas / Curvy · Anterior / Previous | [lucia_14.ini](presets/previous/lucia-v2/lucia_14.ini) | Preview Fat → Fat Stage → Max (14) |
 | Jason · Musculatura definida / Athletic | [jason_muscle.ini](presets/jason_muscle.ini) | Preview Muscles → Muscle Level → 10 |
 
 ## Português
@@ -28,7 +31,7 @@ Use um ou ambos os presets. Os arquivos definem a forma do corpo no estágio má
 
 1. Confira se o Heavy Weight aparece no menu do Kerosene. A tecla usada nesta configuração é **F4**.
 2. Baixe e extraia o ZIP. Faça uma cópia dos arquivos de mesmo nome que já existem na pasta de destino, fora da instalação.
-3. Copie apenas o INI escolhido para `plugins/Kerosene/addons/heavy-weight/presets/` dentro da instalação ativa. Mantenha o nome original e evite criar uma segunda pasta `presets`.
+3. Copie apenas o INI escolhido para `plugins/Kerosene/addons/heavy-weight/presets/` dentro da instalação ativa. Mantenha o nome original e evite criar uma segunda pasta `presets`. A V4 e a V2 da Lucia usam o mesmo nome de arquivo, então copie só uma delas.
 4. Com o personagem selecionado, abra **F4 → Heavy Weight → Tools → Reload Settings Files**. Se o jogo estava fechado, basta iniciá-lo.
 5. Em **Tools**, ative a prévia indicada na tabela. Desative a prévia depois do teste para voltar ao estágio do seu save.
 
@@ -42,7 +45,7 @@ These independent presets define the maximum body or muscle shape in Heavy Weigh
 
 1. Check that **Heavy Weight** appears in Kerosene. This setup uses **F4**.
 2. Extract the ZIP. Back up any matching files outside the game folder.
-3. Copy the selected INI directly into `plugins/Kerosene/addons/heavy-weight/presets/` in your active installation. Keep the filename unchanged.
+3. Copy the selected INI directly into `plugins/Kerosene/addons/heavy-weight/presets/` in your active installation. Keep the filename unchanged. Lucia V4 and V2 share the same filename, so copy only one of them.
 4. Start the game or use **F4 → Heavy Weight → Tools → Reload Settings Files**. Select the character and use the preview shown in the table. Turn preview off to return to your saved stage.
 5. To undo, restore the previous file or remove only the new INI if there was no previous file. Reload settings again.
 
@@ -50,14 +53,16 @@ These independent presets define the maximum body or muscle shape in Heavy Weigh
 
 ## Ajustes principais / Key settings
 
-| Lucia V2 | Value | Jason | Value |
+| Lucia V4 | Value | Jason | Value |
 | --- | ---: | --- | ---: |
-| Breast size / height | 55 / 5 | Chest / back muscle | 25 / 21 |
-| Belly fat / roundness | -40 / -20 | Belly / shoulder muscle | 29 / 24 |
-| Butt size / fat / muscle | 38 / 40 / 22 | Biceps / triceps | 12 / 11 |
-| Thigh fat / muscle | 8 / 15 | Thigh / calf muscle | 20 / 17 |
+| Breast size / height | 40 / 0 | Chest / back muscle | 25 / 21 |
+| Belly fat / roundness | -46 / -25 | Belly / shoulder muscle | 29 / 24 |
+| Butt size / fat / muscle | 32 / 36 / 20 | Biceps / triceps | 12 / 11 |
+| Thigh fat / muscle | 8 / 8 | Thigh / calf muscle | 20 / 17 |
 
 V1 → V2 · Lucia · `breast_height` 0 → 5 · `belly_round` -15 → -20.
+
+V2 → V4 · Lucia · `chest_fat` 35 → 28 · `breast_size` 55 → 40 · `breast_height` 5 → 0 · `breast_round` 35 → 20 · `belly_fat` -40 → -46 · `belly_round` -20 → -25 · `love_handles` -40 → -50 · `butt_size` 38 → 32 · `butt_fat` 40 → 36 · `butt_muscle` 22 → 20 · `thigh_muscle` 15 → 8 · `upper_arm_fat` 2 → -8. Músculos reduzidos / Reduced muscle: `calf_muscle` -25, `shoulder_muscle` -20, `upper_arm_muscle` -15, `forearm_muscle` -10.
 
 [Machine-readable preset index / Índice para ferramentas](presets.json) · [Heavy Weight by sweetbellly](https://github.com/sweetbellly/heavy-weight-kerosene) · [Kerosene](https://github.com/ACDevkit/Kerosene)
 

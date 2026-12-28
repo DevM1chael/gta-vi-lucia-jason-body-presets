@@ -12,8 +12,14 @@
   "presets": [
     {
       "character": "Lucia",
-      "version": "V2",
+      "version": "V4",
       "file": "presets/lucia_14.ini",
+      "previous": [
+        {
+          "version": "V2",
+          "file": "presets/previous/lucia-v2/lucia_14.ini"
+        }
+      ],
       "reference": {
         "base_fat": 1,
         "extra_fat": 12,
