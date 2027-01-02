@@ -12,6 +12,19 @@
   "presets": [
     {
       "character": "Lucia",
+      "version": "V6.7",
+      "name": "Final",
+      "file": "presets/lucia-v6.7/lucia_14.ini",
+      "body_base": "native",
+      "replaces_same_file_as": "presets/lucia_14.ini",
+      "required_addon": "addons/heavy-weight-native-base/HeavyWeight.asi",
+      "tested_launcher": "Suspect Native",
+      "tested_kerosene": "0.15.5-alpha",
+      "gallery": "images/lucia-v6.7",
+      "install_directory": "mods/Kerosene/addons/heavy-weight/presets/"
+    },
+    {
+      "character": "Lucia",
       "version": "V5.1",
       "file": "presets/lucia_14.ini",
       "previous": [
